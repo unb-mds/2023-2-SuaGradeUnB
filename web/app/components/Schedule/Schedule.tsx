@@ -73,7 +73,7 @@ export default function Schedule({ schedules, preview, toDownload, ...props }: S
                     <div className="flex">
                         {days.map((day, index) =>
                             <div key={index} className="text-center w-28 m-[2px]">
-                                <p>{day}</p>
+                                <p translate="no">{day}</p>
                             </div>
                         )}
                     </div>
@@ -106,7 +106,7 @@ export default function Schedule({ schedules, preview, toDownload, ...props }: S
                                     <li>
                                         <span className={`font-semibold ${toDownload ? 'font-mono' : ''}`}>
                                             {schedule.discipline.code}
-                                        </span> - {schedule.discipline.name} - <span className={toDownload ? 'font-mono' : ''}>({schedule.classroom})</span>
+                                        </span> - <span translate="no">{schedule.discipline.name}</span> - <span className={toDownload ? 'font-mono' : ''}>({schedule.classroom})</span>
                                     </li>
                                     <span className='font-semibold'>PROFESSORES:</span>
                                     <ul className='list-inside'>

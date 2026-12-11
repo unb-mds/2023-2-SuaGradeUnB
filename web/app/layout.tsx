@@ -11,14 +11,14 @@ import SchedulesContextProvider from './contexts/SchedulesContext';
 
 import { Toaster } from 'react-hot-toast';
 
-export const poppins = Poppins({
+const poppins = Poppins({
   weight: ['100', '200', '300', '400', '500', '600', '700', '800', '900'],
   style: ['normal', 'italic'],
   subsets: ['latin'],
   variable: '--font-poppins',
 });
 
-export const chivoMono = Chivo_Mono({
+const chivoMono = Chivo_Mono({
   weight: ['100', '200', '300', '400', '500', '600', '700', '800', '900'],
   style: ['normal', 'italic'],
   subsets: ['latin'],
@@ -36,7 +36,7 @@ export default function RootLayout({
   children: React.ReactNode
 }) {
   return (
-    <html lang="en">
+    <html lang="pt-BR">
       <body className={`${poppins.variable} ${chivoMono.variable} max-h-screen font-sans bg-white`}>
         <Toaster />
         <SchedulesContextProvider>
