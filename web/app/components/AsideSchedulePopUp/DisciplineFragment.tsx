@@ -33,7 +33,7 @@ function DisciplineFragmentJSX({ handleDisciplineToggle, ...props }: {
                     className='absolute left-0'
                     height={24} width={24}
                     src={discipline.expanded ? expand_more : expand_less} alt="expand icon" />
-                <span className='font-semibold text-left pl-6'>
+                <span translate="no" className='font-semibold text-left pl-6'>
                     {discipline.name} - {discipline.code}
                 </span>
             </button>
